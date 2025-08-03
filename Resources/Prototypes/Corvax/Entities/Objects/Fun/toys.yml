@@ -1,0 +1,53 @@
+- type: entity
+  parent: PlushieOrangeFox
+  id: HolyPlushieOrangeFox
+  name: holy fox plushie
+  description: A cute plushie that look like a foxxo! Hmm.. This is very strange.. 
+  components:
+  - type: PointLight
+    color: "#FFD700FF"
+    energy: 5
+    radius: 3
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Effects/hallelujah.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/hallelujah.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Effects/hallelujah.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Effects/hallelujah.ogg
+  - type: Sprite
+    sprite: _NF/Objects/Fun/foxplushie.rsi
+    state: holy
+  - type: UseDelay
+    delay: 2.0
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieNekoArk
+  name: Neko Ark
+  description: With lowe from Anenerbe CORP.
+  components:
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Corvax/Effects/buranya.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/Corvax/Effects/doridori.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Corvax/Effects/buranya.ogg
+  - type: Sprite
+    sprite: /Textures/Corvax/Objects/Fun/nekoark.rsi
+    state: icon
+    scale: 0.8, 0.8
+    rotation: 35
+  - type: UseDelay
+    delay: 5.0
+  - type: Construction
+    graph: PlushieNekoArk
+    node: NekoArk
