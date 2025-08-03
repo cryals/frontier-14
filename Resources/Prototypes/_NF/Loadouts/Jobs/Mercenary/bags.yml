@@ -1,0 +1,23 @@
+- type: loadout
+  id: MercenaryClothingBackpackMercenary
+  price: 0
+  equipment:
+    back: ClothingMilitaryBackpack # Corvax-Frontier
+
+- type: loadout
+  id: MercenaryClothingBackpackDuffelMercenary
+  price: 0
+  equipment:
+    back: ClothingBackpackDuffelMilitary # Corvax-Frontier
+
+- type: loadout
+  id: MercenaryClothingBackpackSatchelMercenary
+  price: 0
+  equipment:
+    back: ClothingBackpackMilitarySatchel # Corvax-Frontier
+
+- type: loadout
+  id: MercenaryClothingBackpackMessengerMercenary
+  price: 0
+  equipment:
+    back: ClothingMilitaryMessenger # Corvax-Frontier
