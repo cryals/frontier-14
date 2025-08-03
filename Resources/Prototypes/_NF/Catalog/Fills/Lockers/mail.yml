@@ -1,0 +1,12 @@
+- type: entity
+  id: LockerMailCarrierFilled
+  suffix: Filled
+  parent: LockerMailCarrier
+  components:
+  - type: StorageFill
+    contents:
+      - id: ClothingOuterWinterCoatMail
+      - id: ClothingEyesHudMail
+      - id: WeaponMailLake
+      - id: BoxMailCapsulePrimed
+        amount: 2
