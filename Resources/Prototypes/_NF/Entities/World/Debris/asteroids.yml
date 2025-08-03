@@ -1,0 +1,763 @@
+﻿# Asteroid types & loot tables
+# region Asteroid Table
+- type: entity
+  id: NFBaseAsteroidDebris
+  parent: NFBaseDebris
+  abstract: true
+  components:
+    - type: MapGrid
+    - type: BlobFloorPlanBuilder
+      floorTileset:
+      - FloorAsteroidSand
+      blobDrawProb: 0.5
+    - type: SimpleFloorPlanPopulator
+      entries:
+        FloorAsteroidSand:
+          - id: NFRockMineralSoft
+            orGroup: rock
+            prob: 1.025
+          - id: NFRockMineralHard
+            orGroup: rock
+            prob: 0.1223
+          # Room
+          - id: NFAsteroidRoomMarker
+            orGroup: rock
+            prob: 0.0002
+    - type: IFF
+      flags: HideLabel
+      color: "#d67e27"
+# endregion Asteroid Table
+
+# region Snow Table
+- type: entity
+  id: NFBaseAsteroidIceDebris
+  parent: NFBaseAsteroidDebris
+  abstract: true
+  components:
+    - type: BlobFloorPlanBuilder
+      floorTileset:
+      - FloorIce
+    - type: SimpleFloorPlanPopulator
+      entries:
+        FloorIce:
+          - id: NFIceMineralSoft
+            orGroup: rock
+            prob: 0.807
+          - id: NFIceMineralHard
+            orGroup: rock
+            prob: 0.1305
+          # Room
+          - id: NFSnowRoomMarker
+            orGroup: rock
+            prob: 0.0002
+    - type: IFF
+      color: "#d6fffc"
+# endregion Snow Table
+
+# region Andesite Table
+- type: entity
+  id: NFBaseAsteroidAndesiteDebris
+  parent: NFBaseAsteroidDebris
+  abstract: true
+  components:
+    - type: BlobFloorPlanBuilder
+      floorTileset:
+      - FloorCaveDrought
+    - type: SimpleFloorPlanPopulator
+      entries:
+        FloorCaveDrought:
+          - id: NFAndesiteMineralSoft
+            orGroup: rock
+            prob: 0.929
+          - id: NFAndesiteMineralHard
+            orGroup: rock
+            prob: 0.1317
+          # Room
+          - id: NFAndesiteRoomMarker
+            orGroup: rock
+            prob: 0.0003
+    - type: IFF
+      color: "#95c280"
+# endregion Andesite Table
+
+# region Basalt Table
+- type: entity
+  id: NFBaseAsteroidBasaltDebris
+  parent: NFBaseAsteroidDebris
+  abstract: true
+  components:
+    - type: BlobFloorPlanBuilder
+      floorTileset:
+      - FloorBasalt
+    - type: SimpleFloorPlanPopulator
+      entries:
+        FloorBasalt:
+          - id: NFBasaltMineralSoft
+            orGroup: rock
+            prob: 0.905
+          - id: NFBasaltMineralHard
+            orGroup: rock
+            prob: 0.115
+          # Room
+          - id: NFBasaltRoomMarker
+            orGroup: rock
+            prob: 0.0002
+    - type: IFF
+      color: "#b5b5b5"
+# endregion Basalt Table
+
+# region Sand Table
+- type: entity
+  id: NFBaseAsteroidSandDebris
+  parent: NFBaseAsteroidDebris
+  abstract: true
+  components:
+    - type: BlobFloorPlanBuilder
+      floorTileset:
+      - FloorLowDesert
+    - type: SimpleFloorPlanPopulator
+      entries:
+        FloorLowDesert:
+          - id: NFSandMineralSoft
+            orGroup: rock
+            prob: 0.899
+          - id: NFSandMineralHard
+            orGroup: rock
+            prob: 0.1227
+          # Room
+          - id: NFSandRoomMarker
+            orGroup: rock
+            prob: 0.0002
+    - type: IFF
+      color: "#cad17b"
+# endregion Sand Table
+
+# region Chromite Table
+- type: entity
+  id: NFBaseAsteroidChromiteDebris
+  parent: NFBaseAsteroidDebris
+  abstract: true
+  components:
+    - type: BlobFloorPlanBuilder
+      floorTileset:
+      - FloorChromite
+    - type: SimpleFloorPlanPopulator
+      entries:
+        FloorChromite:
+          - id: NFChromiteMineralSoft
+            orGroup: rock
+            prob: 0.8225
+          - id: NFChromiteMineralHard
+            orGroup: rock
+            prob: 0.11175
+          # Room
+          - id: NFChromiteRoomMarker
+            orGroup: rock
+            prob: 0.0002
+    - type: IFF
+      color: "#8178cc"
+# endregion Chromite Table
+
+# region AsteroidRock Table
+- type: entity
+  id: NFBaseAsteroidRockDebris
+  parent: NFBaseAsteroidDebris
+  abstract: true
+  components:
+    - type: BlobFloorPlanBuilder
+      floorTileset:
+        - FloorAsteroidSand
+    - type: SimpleFloorPlanPopulator
+      entries:
+        FloorAsteroidSand:
+          - id: NFAsteroidMineralSoft
+            orGroup: rock
+            prob: 1.392
+          - id: NFAsteroidMineralHard
+            orGroup: rock
+            prob: 0.1682
+          # Room
+          - id: NFAsteroidRockRoomMarker
+            orGroup: rock
+            prob: 0.0002
+    - type: IFF
+      color: "#BF8C5C"
+# endregion AsteroidRock Table
+
+# region Scrap Table
+- type: entity
+  id: NFBaseAsteroidScrapDebris
+  parent: NFBaseAsteroidDebris
+  abstract: true
+  components:
+    - type: BlobFloorPlanBuilder
+      floorTileset:
+      - Lattice
+    - type: SimpleFloorPlanPopulator
+      entries:
+        Lattice:
+          - id: NFScrapMineralSoft
+            orGroup: rock
+            prob: 0.77
+          - id: WallSolidRust
+            orGroup: rock
+            prob: 0.05
+    - type: IFF
+      color: "#fcdec7"
+# endregion Scrap Table
+
+# region Asteroid Entities
+- type: entity
+  id: NFAsteroidDebrisSmall
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris small
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 16
+      radius: 6
+
+- type: entity
+  id: NFAsteroidDebrisMedium
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris medium
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 24
+      radius: 8
+
+- type: entity
+  id: NFAsteroidDebrisLarge
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris large
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 36
+      radius: 10
+
+- type: entity
+  id: NFAsteroidDebrisExtraLarge
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris extra large
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 52
+      radius: 12
+
+- type: entity
+  id: NFAsteroidDebrisHuge
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris huge
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 72
+      radius: 16
+
+- type: entity
+  id: NFAsteroidDebrisExtraHuge
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris extra huge
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 96
+      radius: 18
+
+- type: entity
+  id: NFAsteroidDebrisEnormous
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris enormous
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 124
+      radius: 20
+
+- type: entity
+  id: NFAsteroidDebrisExtraEnormous
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris extra enormous
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 156
+      radius: 22
+
+- type: entity
+  id: NFAsteroidDebrisMassive
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris massive
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 192
+      radius: 24
+
+- type: entity
+  id: NFAsteroidDebrisExtraMassive
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris extra massive
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 232
+      radius: 24
+
+- type: entity
+  id: NFAsteroidDebrisGigantic
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris gigantic
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 276
+      radius: 26
+
+- type: entity
+  id: NFAsteroidDebrisExtraGigantic
+  parent: NFBaseAsteroidDebris
+  name: asteroid debris extra gigantic
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: BlobFloorPlanBuilder
+      floorPlacements: 324
+      radius: 28
+# endregion Asteroid Entities
+
+# region Ice Entities
+- type: entity
+  id: NFAsteroidIceDebrisSmall
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisSmall]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisMedium
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisMedium]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisLarge
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisExtraLarge
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisExtraLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisHuge
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisExtraHuge
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisExtraHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisEnormous
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisExtraEnormous
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisExtraEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisMassive
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisExtraMassive
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisExtraMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisGigantic
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisGigantic]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidIceDebrisExtraGigantic
+  parent: [NFBaseAsteroidIceDebris, NFAsteroidDebrisExtraGigantic]
+  categories: [ HideSpawnMenu ]
+# endregion Ice Entities
+
+# region Andesite Entities
+- type: entity
+  id: NFAsteroidAndesiteDebrisSmall
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisSmall]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisMedium
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisMedium]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisLarge
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisExtraLarge
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisExtraLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisHuge
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisExtraHuge
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisExtraHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisEnormous
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisExtraEnormous
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisExtraEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisMassive
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisExtraMassive
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisExtraMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisGigantic
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisGigantic]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidAndesiteDebrisExtraGigantic
+  parent: [NFBaseAsteroidAndesiteDebris, NFAsteroidDebrisExtraGigantic]
+  categories: [ HideSpawnMenu ]
+# endregion Andesite Entities
+
+# region Basalt Entities
+- type: entity
+  id: NFAsteroidBasaltDebrisSmall
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisSmall]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisMedium
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisMedium]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisLarge
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisExtraLarge
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisExtraLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisHuge
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisExtraHuge
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisExtraHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisEnormous
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisExtraEnormous
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisExtraEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisMassive
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisExtraMassive
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisExtraMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisGigantic
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisGigantic]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidBasaltDebrisExtraGigantic
+  parent: [NFBaseAsteroidBasaltDebris, NFAsteroidDebrisExtraGigantic]
+  categories: [ HideSpawnMenu ]
+# endregion Basalt Entities
+
+# region Sand Entities
+- type: entity
+  id: NFAsteroidSandDebrisSmall
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisSmall]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisMedium
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisMedium]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisLarge
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisExtraLarge
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisExtraLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisHuge
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisExtraHuge
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisExtraHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisEnormous
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisExtraEnormous
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisExtraEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisMassive
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisExtraMassive
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisExtraMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisGigantic
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisGigantic]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidSandDebrisExtraGigantic
+  parent: [NFBaseAsteroidSandDebris, NFAsteroidDebrisExtraGigantic]
+  categories: [ HideSpawnMenu ]
+# endregion Sand Entities
+
+# region Chromite Entities
+- type: entity
+  id: NFAsteroidChromiteDebrisSmall
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisSmall]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisMedium
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisMedium]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisLarge
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisExtraLarge
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisExtraLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisHuge
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisExtraHuge
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisExtraHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisEnormous
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisExtraEnormous
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisExtraEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisMassive
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisExtraMassive
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisExtraMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisGigantic
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisGigantic]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidChromiteDebrisExtraGigantic
+  parent: [NFBaseAsteroidChromiteDebris, NFAsteroidDebrisExtraGigantic]
+  categories: [ HideSpawnMenu ]
+# endregion Chromite Entities
+
+# region AsteroidRock Entities
+- type: entity
+  id: NFAsteroidRockDebrisSmall
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisSmall]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisMedium
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisMedium]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisLarge
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisExtraLarge
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisExtraLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisHuge
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisExtraHuge
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisExtraHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisEnormous
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisExtraEnormous
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisExtraEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisMassive
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisExtraMassive
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisExtraMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisGigantic
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisGigantic]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidRockDebrisExtraGigantic
+  parent: [NFBaseAsteroidRockDebris, NFAsteroidDebrisExtraGigantic]
+  categories: [ HideSpawnMenu ]
+# endregion AsteroidRock Entities
+
+# region Scrap Entities
+- type: entity
+  id: NFAsteroidScrapDebrisSmall
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisSmall]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisMedium
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisMedium]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisLarge
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisExtraLarge
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisExtraLarge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisHuge
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisExtraHuge
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisExtraHuge]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisEnormous
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisExtraEnormous
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisExtraEnormous]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisMassive
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisExtraMassive
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisExtraMassive]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisGigantic
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisGigantic]
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: NFAsteroidScrapDebrisExtraGigantic
+  parent: [NFBaseAsteroidScrapDebris, NFAsteroidDebrisExtraGigantic]
+  categories: [ HideSpawnMenu ]
+# endregion Scrap Entities
