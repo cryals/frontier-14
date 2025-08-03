@@ -1,0 +1,34 @@
+- type: loadout
+  id: NFPirateClothingHeadBandBlack
+  equipment:
+    head: ClothingHeadBandBlack
+
+- type: loadout
+  id: NFPirateClothingHeadBandBrown
+  equipment:
+    head: ClothingHeadBandBrown
+
+- type: loadout
+  id: NFPirateClothingHeadBandGrey
+  equipment:
+    head: ClothingHeadBandGrey
+
+- type: loadout
+  id: NFPirateClothingHeadBandRed
+  equipment:
+    head: ClothingHeadBandRed
+
+- type: loadout
+  id: NFPirateClothingHeadHatPirateTricord
+  equipment:
+    head: ClothingHeadHatPirateTricord
+
+- type: loadout
+  id: NFPirateClothingHeadHatPirate
+  equipment:
+    head: ClothingHeadHatPirate
+
+- type: loadout
+  id: NFPirateClothingHeadHatPirateLuffy
+  equipment:
+    head: ClothingHeadHatPirateLuffy
