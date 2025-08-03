@@ -1,0 +1,41 @@
+#T0
+- type: loadout
+  id: ContractorMedicalTrackingImplanter
+  name: медицинский трекер #Corvax-Frontier
+  storage:
+    back:
+    - MedicalTrackingImplanter
+
+#T1
+- type: loadout
+  id: ContractorLightImplanter
+  name: имплантер фонарика #Corvax-Frontier
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 1000
+  storage:
+    back:
+    - LightImplanter
+
+- type: loadout
+  id: ContractorBikeHornImplanter
+  name: имплантер хонк-гудка #Corvax-Frontier
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 1000
+  storage:
+    back:
+    - BikeHornImplanter
+
+- type: loadout
+  id: ContractorSadTromboneImplanter
+  name: имплант "Грустный тромбон" #Corvax-Frontier
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 1000
+  storage:
+    back:
+    - SadTromboneImplanter
