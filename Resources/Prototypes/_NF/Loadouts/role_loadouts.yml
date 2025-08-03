@@ -1,0 +1,363 @@
+# Contractor
+- type: roleLoadout
+  id: JobContractor
+  groups:
+  - ContractorHead
+  - ContractorNeck
+  - ContractorJumpsuit
+  - ContractorGloves
+  - ContractorBackpack
+  - ContractorOuterClothing
+  - ContractorShoes
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorPDA
+  - ContractorBelt
+  - ContractorBoxSurvival
+  - ContractorEncryptionKey
+  - ContractorImplanter
+  - ContractorUtility
+  - ContractorFun
+  - ContractorTrinkets
+
+# Mercenary
+- type: roleLoadout
+  id: JobMercenary
+  groups:
+  - MercenaryHead
+  - ContractorNeck
+  - MercenaryJumpsuit
+  - MercenaryGloves
+  - MercenaryBackpack
+  - MercenaryOuterClothing
+  - MercenaryShoes
+  - MercenaryFace
+  - MercenaryGlasses
+  - MercenaryPDA
+  - MercenaryBelt
+  - ContractorBoxSurvival
+  - ContractorEncryptionKey
+  - ContractorImplanter
+  - ContractorUtility
+  - ContractorFun
+  - ContractorTrinkets
+
+# Pilot
+- type: roleLoadout
+  id: JobPilot
+  groups:
+  - PilotHead
+  - PilotNeck
+  - PilotJumpsuit
+  - PilotGloves
+  - PilotBackpack
+  - PilotOuterClothing
+  - PilotShoes
+  - PilotFace
+  - PilotGlasses
+  - PilotPDA
+  - ContractorBelt
+  - ContractorBoxSurvival
+  - ContractorEncryptionKey
+  - ContractorImplanter
+  - ContractorUtility
+  - ContractorFun
+  - ContractorTrinkets
+
+# Frontier
+- type: roleLoadout
+  id: JobValet
+  groups:
+  - ContractorNeck
+  - ValetJumpsuit
+  - ContractorBackpack
+  - ContractorShoes
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+  - ContractorBoxSurvival
+  - ContractorEncryptionKey
+  - ContractorImplanter
+  - ContractorFun
+  - ContractorTrinkets
+
+- type: roleLoadout
+  id: JobMailCarrier
+  groups:
+  - ContractorNeck
+  - MailCarrierJumpsuit
+  - ContractorGloves
+  - MailCarrierBackpack
+  - MailCarrierOuterClothing
+  - ContractorShoes
+  - ContractorFace
+  - ContractorBoxSurvival
+  - ContractorEncryptionKey
+  - ContractorImplanter
+  - ContractorFun
+  - ContractorTrinkets
+
+- type: roleLoadout
+  id: JobStationTrafficController
+  groups:
+  - StcHead
+  - ContractorNeck
+  - StcJumpsuit
+  - ContractorGloves
+  - ContractorBackpack
+  - ContractorOuterClothing
+  - StcShoes
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+  - ContractorBoxSurvival
+  - ContractorImplanter
+  - ContractorFun
+  - ContractorTrinkets
+
+- type: roleLoadout
+  id: JobStationRepresentative
+  groups:
+  - StationRepHead
+  - StationRepNeck
+  - StationRepJumpsuit
+  - StationRepGloves
+  - StationRepBackpack
+  - StationRepOuterClothing
+  - ContractorShoes
+  - ContractorFace
+  - ContractorGlasses
+  - ContractorBelt
+  - ContractorBoxSurvival
+  - ContractorImplanter
+  - ContractorFun
+  - ContractorTrinkets
+
+- type: roleLoadout
+  id: JobSecurityGuard
+  groups:
+  - SecurityGuardHead
+  - SecurityGuardJumpsuit
+  - SecurityGuardGloves
+  - SecurityGuardBackpack
+  - SecurityGuardOuterClothing
+  - SecurityGuardShoes
+  - SecurityGuardFace
+  - SecurityGuardPDA
+  - SecurityGuardBelt
+  - NfsdBoxSurvival
+  - ContractorImplanter
+  - ContractorEncryptionKey
+  - ContractorFun
+  - ContractorTrinkets
+
+# Nfsd
+- type: roleLoadout
+  id: JobCadet
+  groups:
+  - CadetHead
+  - CadetJumpsuit
+  - NfsdGlovesBrown
+  - NfsdBackpackBrown
+  - CadetOuterClothing
+  - NfsdShoesBrown
+  - NfsdFace
+  - NfsdGlasses
+  - CadetPDA
+  - NfsdBelt
+  - NfsdBoxSurvival
+  - ContractorImplanter
+  - ContractorEncryptionKey
+  - ContractorFun
+  - ContractorTrinkets
+
+- type: roleLoadout
+  id: JobDeputy
+  groups:
+  - DeputyHead
+  - DeputyJumpsuit
+  - NfsdGlovesBrown
+  - NfsdBackpackBrown
+  - DeputyOuterClothing
+  - NfsdShoesBrown
+  - NfsdFace
+  - NfsdGlasses
+  - DeputyPDA
+  - NfsdBelt
+  - NfsdBoxSurvival
+  - ContractorImplanter
+  - ContractorEncryptionKey
+  - ContractorFun
+  - ContractorTrinkets
+  
+- type: roleLoadout
+  id: JobBrigmedic
+  groups:
+  - BrigmedicHead
+  - BrigmedicNeck
+  - BrigmedicJumpsuit
+  - BrigmedicGloves
+  - NfsdBackpackCream
+  - BrigmedicOuterClothing
+  - NfsdShoesCream
+  - BrigmedicFace
+  - BrigmedicGlasses
+  - BrigmedicPDA
+  - BrigmedicBelt
+  - NfsdBoxSurvival
+  - ContractorImplanter
+  - ContractorEncryptionKey
+  - ContractorFun
+  - ContractorTrinkets
+
+- type: roleLoadout
+  id: JobDetectiveNF
+  groups:
+  - DetectiveNFHead
+  - DetectiveNFJumpsuit
+  - DetectiveNFGloves
+  - NfsdBackpackBrown
+  - DetectiveNFOuterClothing
+  - NfsdShoesBrown
+  - NfsdFace
+  - NfsdGlasses
+  - DetectiveNFPDA
+  - NfsdBelt
+  - NfsdBoxSurvival
+  - ContractorImplanter
+  - ContractorEncryptionKey
+  - ContractorFun
+  - ContractorTrinkets
+
+# - type: roleLoadout # Fix when this is actully used
+  # id: JobPrisonGuard
+  # groups:
+  # - PrisonGuardHead
+  # - PrisonGuardJumpsuit
+  # - NfsdGlovesBrown
+  # - NfsdBackpackBrown
+  # - PrisonGuardOuterClothing
+  # - NfsdShoesBrown
+  # - NfsdFace
+  # - NfsdGlasses
+  # - PrisonGuardPDA
+  # - NfsdBelt
+  # - NfsdBoxSurvival
+  # - ContractorImplanter
+  # - ContractorEncryptionKey
+  # - ContractorFun
+  # - ContractorTrinkets
+
+- type: roleLoadout
+  id: JobBailiff
+  groups:
+  - BailiffHead
+  - BailiffJumpsuit
+  - NfsdGlovesCream
+  - NfsdBackpackBrown
+  - BailiffOuterClothing
+  - NfsdShoesCream
+  - NfsdFace
+  - NfsdGlasses
+  - BailiffPDA
+  - NfsdBelt
+  - NfsdBoxSurvival
+  - ContractorImplanter
+  - ContractorEncryptionKey
+  - ContractorFun
+  - ContractorTrinkets
+
+- type: roleLoadout
+  id: JobSeniorOfficer
+  groups:
+  - SeniorOfficerHead
+  - SeniorOfficerJumpsuit
+  - NfsdGlovesCream
+  - NfsdBackpackBrown
+  - SeniorOfficerOuterClothing
+  - NfsdShoesBrown
+  - NfsdFace
+  - NfsdGlasses
+  - SeniorOfficerPDA
+  - NfsdBelt
+  - NfsdBoxSurvival
+  - ContractorImplanter
+  - ContractorEncryptionKey
+  - ContractorFun
+  - ContractorTrinkets
+
+- type: roleLoadout
+  id: JobSheriff
+  groups:
+  - SheriffHead
+  - SheriffNeck
+  - SheriffJumpsuit
+  - NfsdGlovesCream
+  - NfsdBackpackBrown
+  - SheriffOuterClothing
+  - NfsdShoesBrown
+  - SheriffFace
+  - NfsdGlasses
+  - SheriffPDA
+  - NfsdBelt
+  - NfsdBoxSurvival
+  - ContractorImplanter
+  - ContractorFun
+  - ContractorTrinkets
+
+# Pirate
+
+- type: roleLoadout
+  id: JobPirate
+  groups:
+#  - PirateHead
+#  - PirateNeck
+  - PirateJumpsuit
+#  - PirateGloves
+  - ContractorBackpack
+#  - PirateOuterClothing
+#  - PirateShoes
+  - PirateFace
+  - PiratePDA
+  - ContractorBoxSurvival
+
+- type: roleLoadout
+  id: JobPirateFirstMate
+  groups:
+#  - PirateHead
+#  - PirateNeck
+  - PirateJumpsuit
+#  - PirateGloves
+  - ContractorBackpack
+#  - PirateOuterClothing
+#  - PirateShoes
+  - PirateFace
+  - PirateFirstMatePDA
+  - ContractorBoxSurvival
+
+- type: roleLoadout
+  id: JobPirateCaptain
+  groups:
+#  - PirateHead
+#  - PirateNeck
+  - PirateJumpsuit
+#  - PirateGloves
+  - ContractorBackpack
+#  - PirateOuterClothing
+#  - PirateShoes
+  - PirateFace
+  - PirateCaptainPDA
+  - ContractorBoxSurvival
+
+# Prisoner
+
+- type: roleLoadout
+  id: JobPrisoner
+  groups:
+#  - PirateHead
+#  - PirateNeck
+  - PrisonerJumpsuit
+#  - PrisonerShoes
+  - PrisonerFace
+  - PrisonerPDA
+  - PrisonerSurvival
