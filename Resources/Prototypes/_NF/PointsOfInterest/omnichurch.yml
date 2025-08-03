@@ -1,0 +1,17 @@
+# Author Info
+# GitHub: DustScoundrel
+# Discord: BlackSails (??)
+
+# Maintainer Info
+# GitHub: ???
+# Discord: ???
+
+# Notes:
+#
+- type: pointOfInterest
+  id: Omnichurch
+  parent: BasePOI
+  name: "Маяк ВсеЦеркви"
+  minimumDistance: 2200
+  maximumDistance: 4900
+  gridPath: /Maps/_NF/POI/beacon.yml
