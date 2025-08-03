@@ -1,0 +1,536 @@
+# Papers (letters, ad copy)
+# TODO: these should really be based on localization strings.
+- type: entity
+  id: PaperMailNFPowerTool
+  name: Опасная реклама
+  categories: [ HideSpawnMenu ]
+  suffix: "реклама электроинструментов, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                    [head=1](не)Опасные инструменты[/head]
+
+                  [head=2]Инструменты со скидкой по сниженным ценам![/head]
+
+                                [head=2]Отправьте нам факс для получения каталога по адресу
+                      [color=#990000]ERROR 0x0000007b: НЕОЖИДАННОЕ ЗНАЧЕНИЕ[/color][/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat1
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 1, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                     [head=1]Я знаю, что [color=#000000]ТЫ[/color] сделал.[/head]
+
+            [head=3]И ты даже представить себе не сможешь, что [color=#800000]Я С ТОБОЙ СДЕЛАЮ![/color][/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat2
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 2, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                        [head=1]Я иду за тобой.[/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat3
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 3, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                                      [head=1]Ты следующий.[/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat4
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 4, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                                       [head=1]Мы наблюдаем за тобой.[/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat5
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 5, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                   [head=2]Я надеюсь, у тебя всё хорошо. Потому что скоро тебе станет плохо.[/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat6
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 6, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+              [head=1]Это всего лишь вопрос времени.[/head]
+
+
+                      [head=1]Наслаждайся моментом, пока можешь.[/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat7
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 7, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+               [head=2]На чей адрес нам отправить твои ОтОрВаНнЫе ЧаСтИ тЕлА, пУпСиК? [color=#8B0000]>:3[/color][/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat8
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 8, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+      [head=2]Какую смерть ты предпочитаешь? Ме-е-е-едле-е-е-енну-у-у-у-ю или бстр?
+      [/head]
+                                      [head=1]Расслабься, шучу.[/head]
+
+                     [head=2]Мне всё равно, что ты подумаешь.[/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat9
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 9, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+          [head=3]Я весь день думаю о том, как хорошо бы смотрелась ТВОЯ голова на полочке МОЕГО камина...[/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat10
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 10, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+               [head=1]Тебе стоило заплатить всю сумму...[/head]
+
+
+                              [head=1]Но теперь уже поздно.[/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat11
+  categories: [ HideSpawnMenu ]
+  suffix: ""
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                [head=3]Твоя мама будет очень скучать по тебе, но ты не волнуйся.[/head]
+
+
+         [head=1]Мы хорошо позаботимся о ней.[/head]
+
+- type: entity
+  id: PaperMailNFVagueThreat12
+  categories: [ HideSpawnMenu ]
+  suffix: "почтовая угроза 11, отформатированная"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+               [head=3]Держу пари, ты сегодня сдохнешь.[/head]
+
+
+                  [head=1]Я даже не побоюсь сжульничать.[/head]
+
+- type: entity
+  id: PaperMailNFPwrGameAd
+  name: рекламная листовка PWR GAME
+  categories: [ HideSpawnMenu ]
+  suffix: "реклама PWR GAME"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                            [head=1]Пейте PWR GAME![/head]
+
+      [head=3]Гордый спонсор чемпионата по тетрису от NanoTrasen[/head]
+
+- type: entity
+  id: PaperMailNFRedBoolAd
+  name: рекламная листовка Ред Булеан
+  categories: [ HideSpawnMenu ]
+  suffix: "Реклама РедБулл"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                 [head=2]Попробуйте НОВЫЙ обновленный Ред Булеан![/head]
+
+                      [head=2]Более [color=#dd0000]1,5 г[/color] кофеина в одной банке![/head]
+
+                 [head=2]Даже ваша девушка не заставит ваше сердце биться с такой скоростью![/head]
+
+- type: entity
+  id: PaperMailNFSpaceColaAd
+  name: рекламная листовка Космической колы
+  categories: [ HideSpawnMenu ]
+  suffix: "реклама Космической колы"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+            [head=2]Классический вкус, который вы так любите, - космическая кола.[/head]
+
+                             [head=2]Теперь сертифицировано как продукт, не содержащий свинца.[/head]
+
+- type: entity
+  id: PaperMailNFSpaceMountainWindAd
+  name: рекламная листовка Спейс Солар Вайнд
+  categories: [ HideSpawnMenu ]
+  suffix: "реклама Спейс Солар Вайнд"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+               [head=3]Когда приходит время игры, есть один выбор:[/head]
+
+                     [head=1]Спейс Солар Вайнд.[/head]
+
+- type: entity
+  id: PaperMailNFSpaceUpAd
+  name: рекламная листовка Спейс Ап
+  categories: [ HideSpawnMenu ]
+  suffix: "реклама Спейс Ап"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+            [head=3]Свежий, освежающий вкус лимона и лайма.[/head]
+
+
+                                        [head=1]Спейс Ап![/head]
+
+
+        [head=2]Попросите вашего бармена принести вам Сон Сью прямо сейчас![/head]
+
+- type: entity
+  id: PaperMailNTSoapAd1
+  categories: [ HideSpawnMenu ]
+  suffix: "реклама мыла 1"
+  parent: Paper
+  components:
+  - type: Paper
+    stampedBy:
+    - stampedColor: '#333333FF'
+      stampedName: Christopher Cleanman
+      stampType: Signature
+    content: |2
+      [head=3]Здравствуйте, уважаемый клиент![/head]
+      Вы были выбраны для получения бесплатного образца ароматизированного мыла, предлагаемого Nanotrasen.
+
+      Почему бы не насладиться приятным тёплым душем с нашим ароматным мылом? Проверено и эффективно защищает от грязи и плесени.
+
+      Мы надеемся, что вам понравится.
+
+      Искренне,
+            Кристофер КлинМен, вице-президент отдела туалетных принадлежностей "NT Habs".
+
+- type: entity
+  id: PaperMailNTSoapAd2
+  categories: [ HideSpawnMenu ]
+  suffix: "реклама мыла 2"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+      [head=2]ПРИВЕТСТВУЮ ВАС, ГРАЖДАНИН ФРОНТИРА[/head]
+
+      НАШИ ОТЧЕТЫ УКАЗЫВАЮТ НА ТО, ЧТО:
+      1. ВЫ НЕ ПРОШЛИ ЕЖЕКВАРТАЛЬНЫЙ ГИГИЕНИЧЕСКИЙ ОСМОТР.
+      2. ЭТО ПРИВЕЛО К СНИЖЕНИЮ ЭФФЕКТИВНОСТИ СЕКТОРА НА [bold]0,02%[/bold].
+
+      К ПИСЬМУ ПРИЛАГАЕТСЯ ПОДБОРКА ГИГИЕНИЧЕСКИХ СРЕДСТВ, ПОДХОДЯЩИХ ДЛЯ ИСПОЛЬЗОВАНИЯ КОМПАНИЕЙ "ORGANICS". МЫ НАДЕЕМСЯ, ЧТО ЭТА СИТУАЦИЯ БУДЕТ БЫСТРО РАЗРЕШЕНА.
+
+      [italic]ЭТО АВТОМАТИЧЕСКОЕ СООБЩЕНИЕ. НЕ ОТВЕЧАЙТЕ.[/italic]
+
+- type: entity
+  id: PaperMailNTConscript
+  categories: [ HideSpawnMenu ]
+  suffix: "призыв"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                     [head=1]НИ ШАГУ НАЗАД.[/head]
+
+
+                       [head=1]ВСЁ ДЛЯ ФРОНТИРА.[/head]
+
+- type: entity
+  id: PaperMailNTMusket
+  categories: [ HideSpawnMenu ]
+  suffix: "мушкет"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+                  [head=2]Используйте мушкет для обороны сектора,
+             как и задумывали отцы-основатели.[/head]
+
+- type: entity
+  id: PaperMailNFPaperPusherAd
+  categories: [ HideSpawnMenu ]
+  suffix: "раздача бумаги"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+          [head=2]Вот ручка для любых писем, которые вы будете писать.
+      [/head]
+            [head=1]Держите её при себе, почаще пользуйтесь ею.[/head]
+
+      [head=2]Желаю вам писать грамотно, аккуратно и со стилем.[/head]
+
+            [head=3]Искренне,
+               [italic]Клуб торговцев бумагой Фронтира[/italic][/head]
+
+- type: entity
+  id: PaperMailNFPetBedAssemblyManual
+  name: инструкция по сборке кровати для домашних животных
+  categories: [ HideSpawnMenu ]
+  suffix: "кровать для животных"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+      
+      [head=1]ХÖГАНÄС[/head]
+
+      [italic](На первой странице есть чёрно-белая фотография кровати для домашних животных.)[/italic]
+
+      [italic](На следующих нескольких страницах вы видите список материалов и фигурку счастливчика, собирающего мебель из палочек.)[/italic]
+
+      [italic](На следующих страницах вы видите набор инструкций по сборке лежанки для домашних животных. Вы уверены, что они вам не нужны? Насколько это может быть сложно?)[/italic]
+
+- type: entity
+  id: PaperMailNTBoxer
+  categories: [ HideSpawnMenu ]
+  suffix: "бокс"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+          [head=2]Тебе придётся защищать свой пояс, чемпион.
+      [/head]
+                [head=1]Они идут за тобой, за твои поясом.[/head]
+
+                  [head=2]Это должно помочь тебе ВЫРУБИТЬ их.[/head]
+
+# Placeholder for an arm-on-use, flashbang fakeout pipebomb
+- type: entity
+  id: PaperMailNFPipebombIntern
+  categories: [ HideSpawnMenu ]
+  suffix: "стажёр по СВУ"
+  parent: Paper
+  components:
+  - type: Paper
+    stampedBy:
+    - stampedColor: '#333333FF'
+      stampedName: Крейк
+      stampType: Signature
+    content: |2
+      [bold]эй, наверное, тебе я должен был отправить взрывчатку?
+
+      это всё, что я смог найти и собрать, надеюсь, это сработает
+
+      удачи[/bold]
+
+- type: entity
+  id: PaperMailNFAntivirus
+  name: Счёт за использование антивируса Коксперски
+  categories: [ HideSpawnMenu ]
+  suffix: "реклама антивируса"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+          [head=1]Счёт[/head][head=3]
+          Программное Обеспечение Коксперски[/head]
+
+      [head=3]Заказ #41003
+      [bold][bullet/][/bold] 1x установочный диск антивируса Коксперски, версии 2.75[/head]
+
+      [head=3]Total: 947381 Кредитов[/head]
+
+      Благодарим вас за покупку Антивирусного Программного Обеспечения Коксперски.
+      Мы заверяем вас, что наш продукт – лучший.
+      Пожалуйста, совершите оплату как можно скорее.
+
+- type: entity
+  id: PaperMailNFEMPPreparedness
+  categories: [ HideSpawnMenu ]
+  name: Форма ответа на вопрос о готовности к ЭМИ
+  suffix: "готовность к ЭМИ"
+  parent: Paper
+  components:
+  - type: Paper
+    content: |2
+
+        [head=1]Реагирование на обеспечение готовности к ЭМИ[/head]
+
+      Вас выбрали для получения комплекта готовности к NT ЭМИ в качестве теста. Обратите внимание, что это всего лишь тест. В реальной чрезвычайной ситуации следуйте инструкциям командного состава вашего судна.
+
+      Как получатель этого письма, пожалуйста, отметьте [bold]любые улучшения[/bold], которые можно было бы внести в готовность судна к ЭМИ, на борту которого вы находились во время открытия, и отправьте эту форму вашему действующему капитану или представителю станции.
+
+      [bold]Date of test:[/bold]
+      [bold]Number of affected items:[/bold]
+      [bold]Perceived severity of incident:[/bold]
+      [bold]Suggested improvements:[/bold]
+
+- type: entity
+  id: PaperMailNFBuildABuddy
+  categories: [ HideSpawnMenu ]
+  name: Письмо "Собери Дружка!"
+  suffix: "Собери Дружка!"
+  parent: Paper
+  components:
+  - type: Paper
+    stampState: paper_stamp-generic
+    stampedBy:
+    - stampedColor: '#FF6699FF'
+      stampedName: Главный специалист по дружбе!
+    - stampedColor: '#333333FF'
+      stampedName: Порезы-От-Скальпеля
+      stampType: Signature
+    content: |2
+
+      [head=1]Примечание о посылке[/head]
+
+      Теперь вы гордый обладатель собственного конструктора "Собери Дружка!"
+
+      Мы надеемся, что ваш новый друг сможет послужить вам плечом, на которое вы сможете опереться в глубинах космоса, и, надеюсь, вы не будете там так одиноки. Лично я считаю, что сборка данного конструктора оказывает довольно благотворное воздействие!
+
+      [bold]Соберите все наши наборы![/bold]
+      [bold][bullet/][/bold] [color=#228B22]Гоблин Грета[/color]
+      [bold][bullet/][/bold] [color=#FFE4C4]Человек Генри[/color]
+      [bold][bullet/][/bold] [color=#FF0000]Унатх Ренди[/color]
+      [bold][bullet/][/bold] [color=#4169E1]Слаймолюд Стивен[/color]
+      [bold][bullet/][/bold] [color=#FF00FF]Вульпканин Валерий[/color]
+
+- type: entity
+  id: PaperMailNFSpaceLaw
+  categories: [ HideSpawnMenu ]
+  suffix: "space-law"
+  parent: Paper
+  components:
+  - type: Paper
+    stampState: paper_stamp-centcom
+    stampedBy:
+    - stampedColor: '#006600FF'
+      stampedName: Центральное Адмиралтейство Фронтира
+    content: |2
+
+            [head=1]Космический закон — ваш щит.[/head]
+
+                  [head=2]С ним вы охраняете Фронтир.[/head][head=3]
+      [/head]
+        [head=1]Запомните это. Хорошо запомните.[/head]
+
+          [head=2]Эта подачка - ваш новый меч, что никогда не заржавеет.[/head]
+
+       [head=2]Держа его в руках, сохраняйте равновесие и владейте им достойно.[/head]
+
+
+
+
+
+
+
+
+                              [head=3][italic]Внутреннее бюро пропаганды[/italic][/head]
+
+- type: entity
+  id: PaperMailNFClurger
+  categories: [ HideSpawnMenu ]
+  suffix: "clurger"
+  parent: Paper
+  components:
+  - type: Paper
+    stampState: paper_stamp-centcom
+    stampedBy:
+    - stampedColor: '#006600FF'
+      stampedName: Центральное Адмиралтейство Фронтира
+    - stampedColor: '#333333FF'
+      stampedName: Дасти Бинн
+      stampType: Signature
+    content: |2
+  
+        [head=1]Уведомление об органической переработке[/head]
+
+      [head=3]В рамках общеотраслевой политики NanoTrasen "[color=#009900]Зелёный ренессанс[/color]" мы переработали одного из питомцев станции, оставшегося с прошлой смены.
+
+      Прилагается запас продовольствия на случай непредвиденных обстоятельств.[/head]
+
+      [bold]Субъект:[/bold] NT-КОТ-4183053 "Скрепка"
+      [bold]ДНК:[/bold] MEOWAACATAMEWTTACMEOWCGGCAT
+      [bold]Перепрофилирование:[/bold] Поддержка
+
+- type: entity
+  id: PaperMailNFMime
+  categories: [ HideSpawnMenu ]
+  suffix: "Мим"
+  parent: Paper
+  components:
+  - type: Paper
+    stampState: paper_stamp-mime
+    stampedBy:
+    - stampedColor: '#777777FF'
+      stampedName: '                    '
+    content: |2
+
+
+
+
+
+
+
+
+
+
+
+
+                                     [head=1][color=#777777]Прими обет молчания.[/color][/head]
