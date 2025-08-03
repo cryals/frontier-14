@@ -1,0 +1,102 @@
+# Randomized spawners to make things a bit more diverse
+# Unlike dungeon spawners, the ones here shouldn't contain
+# contraband or otherwise restricted items or machines
+
+# Clutter
+
+# Tools
+
+# Clothes
+
+#region Furniture/lockers
+- type: entityTable
+  id: TableRandomSuitStorageMercenary
+  table: !type:GroupSelector
+    children:
+    # Common
+    - !type:GroupSelector
+      children:
+      - id: SuitStorageMercenary
+      - id: SuitStoragePrivateSecurity
+      - id: SuitStorageEVAMercenary
+      - id: SuitStorageEVAPrivateSec
+
+- type: entity
+  id: SpawnShuttleGearSuitStorageUnitsMercenary
+  parent: MarkerBase
+  name: random suit storage unit
+  suffix: "Shuttle, Mercenary"
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: Structures/Storage/suit_storage.rsi
+        state: base
+      - sprite: Structures/Storage/suit_storage.rsi
+        state: door
+      - sprite: _NF/Markers/general.rsi
+        state: questionmark
+        color: red
+  - type: EntityTableSpawner
+    offset: 0.0
+    table: !type:NestedSelector
+      tableId: TableRandomSuitStorageMercenary
+      prob: 1.00
+
+#region Machines
+- type: entityTable
+  id: TableRandomVendomatClothing
+  table: !type:GroupSelector
+    children:
+    # Common
+    - !type:GroupSelector
+      weight: 95
+      children:
+      - id: VendingMachineClothing
+      - id: VendingMachineWinter
+      - id: VendingMachineHydrobe
+      - id: VendingMachineTheater
+      - id: VendingMachineLawDrobe
+      - id: VendingBarDrobe
+      - id: VendingMachineChapel
+      - id: VendingMachineCargoDrobe
+      - id: VendingMachineMediDrobe
+      - id: VendingMachineChemDrobe
+      - id: VendingMachineCuraDrobe
+      - id: VendingMachineAtmosDrobe
+      - id: VendingMachineEngiDrobe
+      - id: VendingMachineChefDrobe
+      - id: VendingMachineJaniDrobe
+      - id: VendingMachineSciDrobe
+      - id: VendingMachineRoboDrobe
+      - id: VendingMachineGeneDrobe
+      - id: VendingMachineViroDrobe
+      - id: VendingMachinePride
+    # Uncommon
+    - !type:GroupSelector
+      weight: 5
+      children:
+      - id: VendingMachineClothingPunk
+      - id: VendingMachineBountyVendPunk
+
+- type: entity
+  id: SpawnShuttleVendomatsClothes
+  parent: MarkerBase
+  name: random vendomat
+  suffix: "Shuttle, Clothes"
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: Structures/Machines/VendingMachines/winterdrobe.rsi
+        state: off
+      - sprite: _NF/Markers/general.rsi
+        state: questionmark
+        color: red
+  - type: EntityTableSpawner
+    offset: 0.0
+    table: !type:NestedSelector
+      tableId: TableRandomVendomatClothing
+      prob: 1.00
+
+# Other
