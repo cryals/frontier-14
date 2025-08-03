@@ -1,0 +1,42 @@
+# Author Info
+# GitHub:
+# Discord: ???
+
+# Maintainer Info
+# GitHub: ???
+# Discord: ???
+
+# Notes:
+# Down at your local saloon
+- type: pointOfInterest
+  id: Grifty
+  parent: BasePOI
+  name: "Заправка Зекинса"
+  minimumDistance: 3250
+  maximumDistance: 5600
+  spawnGroup: Scrapyard
+  gridPath: /Maps/_NF/POI/grifty.yml
+  addComponents:
+  - type: StationTransit
+    routes:
+      SpawnPoints: 50
+  - type: SolarPoweredGrid
+    trackOnInit: true
+    doNotCull: true
+  - type: IFF
+    color: "#ffa600"
+  - type: ProtectedGrid
+    noGridCollision: true #CorvaxFrontier
+
+- type: gameMap
+  id: Grifty
+  mapName: "Заправка Зекинса"
+  mapPath: /Maps/_NF/POI/grifty.yml
+  minPlayers: 0
+  stations:
+    Grifty:
+      stationProto: DeadDropRecordsFrontierOutpost
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: "Заправка Зекинса"
+        - type: BindToStationVariationPassExemption

@@ -1,0 +1,250 @@
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineShip
+  suffix: Ship
+  components:
+  - type: FaxMachine
+    useStationName: true
+  - type: PowerSwitch
+
+- type: entity
+  parent: FaxMachineShip
+  id: FaxMachineShipAntag
+  suffix: Ship, Antag
+  components:
+  - type: FaxMachine
+    useStationName: true
+  - type: ApcPowerReceiver
+    powerDisabled: true #starts off
+
+# Outpost
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFOutpostSTC
+  suffix: Outpost, STC
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "АФ - Диспетчерская" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFOutpostSR
+  suffix: Outpost, SR
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "АФ - Офис представителя" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFOutpostGuard
+  suffix: Outpost, Guard
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "АФ - Охрана" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFOutpostReception
+  suffix: Outpost, Reception
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "АФ - Приёмная" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineCaptain]
+  id: FaxMachineNFOutpostAdministration
+  suffix: Outpost, Administration
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "АФ - Административная" #Corvax-Frontier
+
+# POI
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFBeacon
+  suffix: POI, Omnichurch Beacon
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Маяк ВсеЦеркви" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineSyndie, FaxMachineShipAntag]
+  id: FaxMachineNFLPBravo
+  suffix: POI, LP Bravo
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Прослушивающий Пункт: Браво" #Corvax-Frontier
+  - type: ApcPowerReceiver
+    powerDisabled: true #starts off
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFLodge
+  suffix: POI, Lodge
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Экспедиционная База" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFPole
+  suffix: POI, Pole
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Полярная Звезда" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFTinnia
+  suffix: POI, Tinnia
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Ресторан Тринньки" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFTrade
+  suffix: POI, Trade
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Торговая Станция" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFTradeSTC
+  suffix: POI, Trade
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Trade Outpost STC" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFTradeMallSTC
+  suffix: POI, Mall STC
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "ТС - Диспетчерская" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFTradeMallNFSD
+  suffix: POI, Trade NFSD
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "ТС - Пост ДСБФ" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFLab
+  suffix: POI, Lab
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Аномальная Лаборатория" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFArena
+  suffix: POI, Arena
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Бойцовская Яма" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFCasino
+  suffix: POI, Casino
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Казино" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFCourthouse
+  suffix: POI, Courthouse
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Суд" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineShipAntag]
+  id: FaxMachineNFCove
+  suffix: POI, Cove
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Пиратская Бухта" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFNfsd
+  suffix: POI, NFSD
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "ДСБФ - Офис Шерифа" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFNfsdLawyer
+  suffix: POI, NFSD Lawyer
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "ДСБФ - ПЮД" #Corvax-Frontier
+
+- type: entity
+  parent: FaxMachineBase
+  id: FaxMachineNFBahama
+  suffix: POI, Bahama
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Багамская Мама" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFEdison
+  suffix: POI, Edison
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Электростанция Эдисона" #Corvax-Frontier
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, FaxMachineBase]
+  id: FaxMachineNFMedicalDispatch
+  suffix: POI, Medical Dispatch
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Госпиталь" #Corvax-Frontier
+
+# Events
+- type: entity
+  parent: FaxMachineNFLPBravo
+  id: FaxMachineNFSyndicateVessel
+  suffix: Event, Syndicate Vessel
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: FaxMachine
+    name: "Неизвестно" #Corvax-Frontier
+  - type: ApcPowerReceiver
+    powerDisabled: false #starts off
