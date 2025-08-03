@@ -1,0 +1,36 @@
+# Author Info
+# GitHub:
+# Discord: Terezi (??)
+
+# Maintainer Info
+# GitHub: ???
+# Discord: ???
+
+# Notes:
+# Down at your local saloon
+- type: pointOfInterest
+  id: CaseysCasino
+  name: "Казино Чокнутого Джерри"
+  minimumDistance: 3250
+  maximumDistance: 5600
+  IFFColor: "#ffa600" #yellorange for faction style
+  gridPath: /Maps/_NF/POI/caseyscasino.yml
+  addComponents:
+  - type: IFF
+    color: "#ffa600"
+    readOnly: true
+  - type: Shuttle
+    angularDamping: 999999
+    linearDamping: 999999
+
+- type: gameMap
+  id: CaseysCasino
+  mapName: "Казино чокнутого Джерри"
+  mapPath: /Maps/_NF/POI/caseyscasino.yml
+  minPlayers: 0
+  stations:
+    CaseysCasino:
+      stationProto: DeadDropFrontierOutpost
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: "Казино чокнутого Джерри"
