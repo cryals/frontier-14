@@ -1,0 +1,50 @@
+- type: entity
+  id: BluespaceSalvage
+  parent: BaseStationEventShortDelay
+  name: NT Bluespace Monitoring # This name shows up in the radio messages.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: StationEvent
+    startRadioAnnouncement: station-event-bluespace-scrap-start-announcement
+    startRadioAnnouncementChannel: Engineering
+    warningRadioAnnouncement: station-event-bluespace-scrap-warning-announcement
+    warningRadioAnnouncementChannel: Engineering
+    endRadioAnnouncement: station-event-bluespace-scrap-end-announcement
+    endRadioAnnouncementChannel: Engineering
+    weight: 5
+    duration: 1800 # 30 minutes
+    maxDuration: 1800 # 30 minutes
+  - type: BluespaceErrorRule
+    groups:
+      grid: !type:BluespaceGridSpawnGroup
+        nameDataset: NamesScrap
+        nameDatasetType: Nanotrasen # they're shuttles
+        minCount: 2
+        maxCount: 3
+        minimumDistance: 1000
+        maximumDistance: 2000
+        addComponents:
+        - type: IFF
+          color: "#AAAAAA"
+        - type: LinkedLifecycleGridParent
+        - type: ProtectedGrid
+          preventArtifactTriggers: true
+        - type: PreventPilot
+        paths:
+        - /Maps/Corvax/Shuttles/Scrap/bison.yml
+#        - /Maps/Corvax/Shuttles/Scrap/canister.yml # Too small
+        - /Maps/Corvax/Shuttles/Scrap/disciple.yml
+        - /Maps/Corvax/Shuttles/Scrap/nugget.yml
+        - /Maps/Corvax/Shuttles/Scrap/orange.yml
+        - /Maps/Corvax/Shuttles/Scrap/point.yml
+        - /Maps/Corvax/Shuttles/Scrap/tide.yml
+        - /Maps/Corvax/Shuttles/Scrap/scrap-investigator.yml # Please replace all this maps ones we finish some automated system
+        - /Maps/Corvax/Shuttles/Scrap/scrap-hauler.yml
+        - /Maps/Corvax/Shuttles/Scrap/scrap-crescent.yml
+        - /Maps/Corvax/Shuttles/Scrap/scrap-barge.yml
+        - /Maps/Corvax/Shuttles/Scrap/scrap-courserx.yml
+        - /Maps/Corvax/Shuttles/Scrap/scrap-comet.yml
+        - /Maps/Corvax/Shuttles/Scrap/scrap-sprinter.yml
+  - type: ActiveRadio
+    channels:
+    - Engineering

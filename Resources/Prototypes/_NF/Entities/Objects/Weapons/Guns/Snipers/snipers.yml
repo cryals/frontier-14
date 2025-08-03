@@ -1,0 +1,32 @@
+# Upstream
+- type: entity
+  id: Kardashev-MosinNonlethal
+  parent: WeaponSniperMosin
+  suffix: Non-lethal
+  components:
+  - type: BallisticAmmoProvider # Inherit whitelist, capacity from parent
+    proto: NFCartridgeRifle30Rubber
+
+# Frontier
+- type: entity
+  name: N2524 Pattern Repeater
+  parent: [ BaseC1Contraband, BaseWeaponSniper, BaseGunWieldable ]
+  id: WeaponSniperRepeater
+  description: A civilian grade lever action firearm, favored by space cowboys across the Frontier for its reliability and stopping power. Uses .45 magnum ammo.
+  components:
+  - type: Sprite
+    sprite: _NF/Objects/Weapons/Guns/Rifles/repeater.rsi
+  - type: Clothing
+    sprite: _NF/Objects/Weapons/Guns/Rifles/repeater.rsi
+  - type: StaticPrice
+    price: 500
+  - type: Gun #Corvax-Frontier
+    fireRate: 1.32
+    projectileSpeed: 32
+    examineCaliber: gun-examine-caliber-45 # Frontier
+  - type: BallisticAmmoProvider
+    whitelist:
+      tags:
+      - NFCartridgePistol45
+    capacity: 7
+    proto: NFCartridgePistol45

@@ -1,0 +1,44 @@
+- type: entity
+  parent: NFBaseBlueprintExpedition
+  id: BlueprintRifleUranium
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - BoxShotgunIncendiary
+    - BoxShotgunUranium
+    - MagazineBoxLightRifleIncendiary
+    - MagazineBoxLightRifleUranium
+    - MagazineBoxMagnumIncendiary
+    - MagazineBoxMagnumUranium
+    - MagazineBoxPistolIncendiary
+    - MagazineBoxPistolUranium
+    - MagazineBoxRifleIncendiary
+    - MagazineBoxRifleUranium
+    - MagazineLightRifleIncendiary
+    - MagazineLightRifleUranium
+    - MagazinePistolIncendiary
+    - MagazinePistolUranium
+    - MagazineRifleIncendiary
+    - MagazineRifleUranium
+    - MagazineShotgunIncendiary
+    - SpeedLoaderMagnumIncendiary
+    - SpeedLoaderMagnumUranium
+
+- type: entity
+  parent: NFBaseBlueprintExpedition
+  id: BlueprintGrenade
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - GrenadeBlast
+    - GrenadeEMP
+    - MagazineGrenadeEmpty
+
+- type: entity
+  parent: NFBaseBlueprintExpedition
+  id: BaseBlueprintWeaponXrayCannon
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - WeaponXrayCannon
+    - WeaponLaserCannon

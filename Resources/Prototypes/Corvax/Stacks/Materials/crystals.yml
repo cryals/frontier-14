@@ -1,0 +1,5 @@
+- type: stack
+  id: MercenaryToken
+  name: crystal-quantum
+  icon: Corvax/Objects/Specific/Mercenary/quantumcrystal.rsi
+  spawn: MercenaryToken
