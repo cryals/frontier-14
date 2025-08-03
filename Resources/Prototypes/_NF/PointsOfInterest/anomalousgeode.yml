@@ -1,0 +1,39 @@
+# Author Info
+# GitHub:
+# Discord: Checkraze
+
+# Maintainer Info
+# GitHub: ???
+# Discord: ???
+
+# Notes:
+# The local Science lab
+- type: pointOfInterest
+  id: AnomalousGeode
+  name: 'Аномальная Жеода'
+  minimumDistance: 2100
+  maximumDistance: 3800
+  spawnGroup: ScienceLab
+  gridPath: /Maps/_NF/POI/anomalousgeode.yml
+  addComponents:
+  - type: IFF
+    color: "#ffa600"
+    readOnly: true
+  - type: Shuttle
+  - type: ProtectedGrid
+    noGridCollision: true #CorvaxFrontier
+
+- type: gameMap
+  id: AnomalousGeode
+  mapName: 'Аномальная Жеода'
+  mapPath: /Maps/_NF/POI/anomalousgeode.yml
+  minPlayers: 0
+  stations:
+    AnomalousGeode:
+      stationProto: StandardFrontierOutpost
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Аномальная Жеода'
+        - type: StationJobs
+          availableJobs: {}
+        - type: StationDeadDropHintExempt
