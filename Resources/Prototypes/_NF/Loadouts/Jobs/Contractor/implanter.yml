@@ -1,0 +1,66 @@
+#T0
+- type: loadout
+  id: ContractorMedicalTrackingImplanter
+  name: медицинский трекер #Corvax-Frontier
+  storage:
+    back:
+    - MedicalTrackingImplanter
+
+#T1
+- type: loadout
+  id: ContractorLightImplanter
+  name: имплантер фонарика #Corvax-Frontier
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 1000
+  storage:
+    back:
+    - LightImplanter
+
+- type: loadout
+  id: ContractorBikeHornImplanter
+  name: имплантер хонк-гудка #Corvax-Frontier
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 1000
+  storage:
+    back:
+    - BikeHornImplanter
+
+- type: loadout
+  id: ContractorSadTromboneImplanter
+  name: имплант "Грустный тромбон" #Corvax-Frontier
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 1000
+  storage:
+    back:
+    - SadTromboneImplanter
+
+#T2
+- type: loadout
+  id: ContractorMimePowersImplanter
+  name: mime vow implanter
+  description: For the budding mime. Take your vow today.
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 5000
+  storage:
+    back:
+    - MimePowersImplanter
+
+- type: loadout
+  id: ContractorBibleUserImplanter
+  name: faith implanter
+  description: For the budding chaplain. Perform miracles, proselytize, and grow your flock.
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 5000
+  storage:
+    back:
+    - BibleUserImplanter
